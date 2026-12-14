@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How Linux Lost the Storefront and Won Everything Behind It</title>
+  <meta name="author" content="Shokhruh Mirzoev">
   <meta name="description" content="How an operating system stuck at 4.45% of human desktop traffic became the foundation of the cloud, smartphones, and all 500 of the world's fastest supercomputers.">
   <link rel="canonical" href="https://smworklair.github.io/">
   <meta property="og:type" content="article">
@@ -356,6 +357,49 @@
       color: var(--mute);
     }
 
+    .author-box {
+      margin-top: 76px;
+      padding: 28px 0 0;
+      border-top: 2px solid var(--ink);
+      max-width: 78ch;
+    }
+
+    .author-kicker {
+      margin: 0 0 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent-text);
+    }
+
+    .author-name {
+      margin: 0 0 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .author-bio {
+      margin: 0 0 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--ink2);
+      max-width: 66ch;
+    }
+
+    .author-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
     @media screen and (max-width: 820px) {
       .split {
         display: block;
@@ -678,6 +722,18 @@
         <li>Linux Kernel Documentation (2026) - <code>conclave.rst</code> kernel maintainer continuity plan: <a href="https://docs.kernel.org/process/conclave.html" target="_blank" rel="noopener noreferrer">docs.kernel.org/process/conclave.html</a></li>
       </ol>
     </section>
+
+    <footer class="author-box">
+      <p class="author-kicker">Author &middot; Open for Internship</p>
+      <p class="author-name">Shokhruh Mirzoev</p>
+      <p class="author-bio">Currently looking for an internship. If you enjoyed this piece or have an opportunity to share, feel free to reach out or browse my code.</p>
+      <div class="author-links">
+        <a href="https://gitlab.com/Smworkspace" target="_blank" rel="noopener noreferrer">GitLab &rarr; Smworkspace</a>
+        <a href="https://github.com/smworklair" target="_blank" rel="noopener noreferrer">GitHub &rarr; smworklair</a>
+        <a href="https://x.com/smworklair" target="_blank" rel="noopener noreferrer">X &rarr; @smworklair</a>
+        <a href="mailto:smworklair@gmail.com">smworklair@gmail.com</a>
+      </div>
+    </footer>
   </main>
 </body>
 </html>
